@@ -43,6 +43,8 @@
   .cover-page .cover-art{border-radius:16px;overflow:hidden;line-height:0}
   /* 표지는 세로 그림이라 글자가 잘리지 않게 전체를 보여 준다 */
   .cover-page .cover-art img{width:min(520px,100%);height:auto;display:block;margin:0 auto}
+  /* 표지 그림 안에 시리즈명과 제목과 원작자가 이미 있어, 위쪽 제목 묶음은 화면낭독용으로만 둔다 */
+  .cover-page.cover-image-title{position:relative;padding-top:20px}
   .page-text{
     font-size:1.45rem;line-height:1.72;font-weight:bold;
     margin:20px 2px 0;text-align:justify;word-break:keep-all;overflow-wrap:break-word;
@@ -101,7 +103,7 @@
   }
 </style></head><body><main class="wrap"><section class="reader" aria-label="동화 읽기">
 <div class="reader-top"><a class="back-btn" href="../">◀ 동화 목록</a><span class="reader-title">천천히 읽는 동화 · <strong>미운 오리 새끼</strong></span></div>
-<div class="cover-page" id="coverCard" title="그림을 누르면 다음 쪽으로 넘어가요"><p class="series">천천히 읽는 동화 · 두 번째 동화</p><h2>미운 오리 새끼</h2><p class="credits">글 안데르센 · 다시쓰기 강성구</p><div class="cover-art"><img id="coverImg" src="../cover-ugly-duckling.webp" alt="위쪽 크림색 바탕에 ‘천천히 읽는 동화’, 큰 글씨로 ‘미운 오리 새끼’, 아래에 ‘한스 크리스티안 안데르센 원작’이라고 적혀 있다. 노을빛 연못 왼쪽 앞에는 회색 아기 새가 앉아 오른쪽의 목 긴 하얀 백조를 바라보고, 왼쪽 뒤에서는 엄마 오리와 노란 아기 오리 네 마리가 헤엄친다. 오른쪽 아래 모서리에는 둥근 틀 안에 작은 크림색 캐릭터가 있다."></div></div>
+<div class="cover-page cover-image-title" id="coverCard" title="그림을 누르면 다음 쪽으로 넘어가요"><p class="series sr-only">천천히 읽는 동화 · 두 번째 동화</p><h2 class="sr-only">미운 오리 새끼</h2><p class="credits sr-only">글 안데르센 · 다시쓰기 강성구</p><div class="cover-art"><img id="coverImg" src="../cover-ugly-duckling.webp" alt="위쪽 크림색 바탕에 ‘천천히 읽는 동화’, 큰 글씨로 ‘미운 오리 새끼’, 아래에 ‘한스 크리스티안 안데르센 원작’이라고 적혀 있다. 노을빛 연못 왼쪽 앞에는 회색 아기 새가 앉아 오른쪽의 목 긴 하얀 백조를 바라보고, 왼쪽 뒤에서는 엄마 오리와 노란 아기 오리 네 마리가 헤엄친다. 오른쪽 아래 모서리에는 둥근 틀 안에 작은 크림색 캐릭터가 있다."></div></div>
 <div class="page-art" id="pageArt" title="그림을 누르면 다음 쪽으로 넘어가요" hidden><img id="img" alt="연못가 풀숲 왼쪽에서 갈색 엄마 오리가 짚 둥지에 몸을 낮추고 고개를 숙인 채 앉아 있다. 둥지 앞쪽에는 옅은 색 알 다섯 개가 나란히 보이고, 주변에는 데이지와 노란 꽃, 긴 갈대가 자란다. 오른쪽 연못에는 연잎과 분홍 연꽃이 떠 있고 작은 잠자리가 날고 있다."></div>
 <div id="text" class="page-text" hidden></div>
 <p id="page" class="page-label"></p>

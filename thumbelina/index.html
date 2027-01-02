@@ -43,6 +43,8 @@
   .cover-page .cover-art{border-radius:16px;overflow:hidden;line-height:0}
   /* 표지는 세로 그림이라 글자가 잘리지 않게 전체를 보여 준다 */
   .cover-page .cover-art img{width:min(520px,100%);height:auto;display:block;margin:0 auto}
+  /* 표지 그림 안에 시리즈명과 제목과 원작자가 이미 있어, 위쪽 제목 묶음은 화면낭독용으로만 둔다 */
+  .cover-page.cover-image-title{position:relative;padding-top:20px}
   .page-text{
     font-size:1.45rem;line-height:1.72;font-weight:bold;
     margin:20px 2px 0;text-align:justify;word-break:keep-all;overflow-wrap:break-word;
@@ -101,7 +103,7 @@
   }
 </style></head><body><main class="wrap"><section class="reader" aria-label="동화 읽기">
 <div class="reader-top"><a class="back-btn" href="../">◀ 동화 목록</a><span class="reader-title">천천히 읽는 동화 · <strong>엄지공주</strong></span></div>
-<div class="cover-page" id="coverCard" title="그림을 누르면 다음 쪽으로 넘어가요"><p class="series">천천히 읽는 동화 · 첫 번째 동화</p><h2>엄지공주</h2><p class="credits">글 안데르센 · 다시쓰기 강성구</p><div class="cover-art"><img id="coverImg" src="../cover-thumbelina.webp" alt="위쪽 크림색 바탕에 ‘천천히 읽는 동화’, 큰 글씨 ‘엄지공주’, ‘한스 크리스티안 안데르센 원작’이라고 적혀 있다. 아래 가운데 커다란 분홍 튤립 안에 금발에 파란 드레스를 입은 엄지공주가 맨발로 앉아 미소 짓고, 둘레에는 데이지와 클로버가 가득하며 오른쪽 아래에 작은 베이지색 캐릭터가 있다."></div></div>
+<div class="cover-page cover-image-title" id="coverCard" title="그림을 누르면 다음 쪽으로 넘어가요"><p class="series sr-only">천천히 읽는 동화 · 첫 번째 동화</p><h2 class="sr-only">엄지공주</h2><p class="credits sr-only">글 안데르센 · 다시쓰기 강성구</p><div class="cover-art"><img id="coverImg" src="../cover-thumbelina.webp" alt="위쪽 크림색 바탕에 ‘천천히 읽는 동화’, 큰 글씨 ‘엄지공주’, ‘한스 크리스티안 안데르센 원작’이라고 적혀 있다. 아래 가운데 커다란 분홍 튤립 안에 금발에 파란 드레스를 입은 엄지공주가 맨발로 앉아 미소 짓고, 둘레에는 데이지와 클로버가 가득하며 오른쪽 아래에 작은 베이지색 캐릭터가 있다."></div></div>
 <div class="page-art" id="pageArt" title="그림을 누르면 다음 쪽으로 넘어가요" hidden><img id="img" alt="왼쪽 의자에 앉은 갈색 머리 아줌마가 턱을 괴고 오른쪽 큰 창밖의 벚꽃과 정원, 작은 집을 아련하게 바라본다. 창가에는 찻잔과 꽃병, 아기 양말과 뜨개 담요가 있고 오른쪽 아래에는 빈 아기 요람, 왼쪽 아래에는 책 위 곰 인형이 놓인 따뜻한 봄날 실내 그림이다."></div>
 <div id="text" class="page-text" hidden></div>
 <p id="page" class="page-label"></p>

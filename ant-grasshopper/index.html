@@ -43,6 +43,8 @@
   .cover-page .cover-art{border-radius:16px;overflow:hidden;line-height:0}
   /* 표지는 세로 그림이라 글자가 잘리지 않게 전체를 보여 준다 */
   .cover-page .cover-art img{width:min(520px,100%);height:auto;display:block;margin:0 auto}
+  /* 표지 그림 안에 시리즈명과 제목과 원작자가 이미 있어, 위쪽 제목 묶음은 화면낭독용으로만 둔다 */
+  .cover-page.cover-image-title{position:relative;padding-top:20px}
   .page-text{
     font-size:1.45rem;line-height:1.72;font-weight:bold;
     margin:20px 2px 0;text-align:justify;word-break:keep-all;overflow-wrap:break-word;
@@ -101,7 +103,7 @@
   }
 </style></head><body><main class="wrap"><section class="reader" aria-label="동화 읽기">
 <div class="reader-top"><a class="back-btn" href="../">◀ 동화 목록</a><span class="reader-title">천천히 읽는 동화 · <strong>개미와 베짱이</strong></span></div>
-<div class="cover-page" id="coverCard" title="그림을 누르면 다음 쪽으로 넘어가요"><p class="series">천천히 읽는 동화 · 네 번째 동화</p><h2>개미와 베짱이</h2><p class="credits">글 이솝 · 다시쓰기 강성구</p><div class="cover-art"><img id="coverImg" src="../cover-ant-grasshopper.webp" alt="위쪽 크림색 바탕에 ‘천천히 읽는 동화’, 큰 글씨 ‘개미와 베짱이’, ‘이솝 우화’가 적혀 있다. 아래 꽃밭 가운데 잎 모자를 쓴 갈색 개미가 왼쪽, 연둣빛 베짱이가 오른쪽에서 손을 잡고 활짝 웃으며, 왼쪽 나무와 나비, 오른쪽 연못과 흰 구름이 보인다. 오른쪽 아래 흰 동그라미 안에는 작고 동그란 베이지색 캐릭터가 서 있다."></div></div>
+<div class="cover-page cover-image-title" id="coverCard" title="그림을 누르면 다음 쪽으로 넘어가요"><p class="series sr-only">천천히 읽는 동화 · 네 번째 동화</p><h2 class="sr-only">개미와 베짱이</h2><p class="credits sr-only">글 이솝 · 다시쓰기 강성구</p><div class="cover-art"><img id="coverImg" src="../cover-ant-grasshopper.webp" alt="위쪽 크림색 바탕에 ‘천천히 읽는 동화’, 큰 글씨 ‘개미와 베짱이’, ‘이솝 우화’가 적혀 있다. 아래 꽃밭 가운데 잎 모자를 쓴 갈색 개미가 왼쪽, 연둣빛 베짱이가 오른쪽에서 손을 잡고 활짝 웃으며, 왼쪽 나무와 나비, 오른쪽 연못과 흰 구름이 보인다. 오른쪽 아래 흰 동그라미 안에는 작고 동그란 베이지색 캐릭터가 서 있다."></div></div>
 <div class="page-art" id="pageArt" title="그림을 누르면 다음 쪽으로 넘어가요" hidden><img id="img" alt="꽃이 가득한 풀밭 가운데 잎 모자를 쓴 갈색 개미가 왼쪽, 연둣빛 베짱이가 오른쪽에 바짝 붙어 앉아 부드럽게 웃고 있다. 왼쪽에는 큰 나무와 데이지, 파란 꽃이 있고 오른쪽 뒤에는 수련이 뜬 연못과 초록 언덕이 펼쳐진다. 하늘에는 나비 두 마리가 날고 왼쪽 아래 클로버에는 무당벌레가 있다."></div>
 <div id="text" class="page-text" hidden></div>
 <p id="page" class="page-label"></p>

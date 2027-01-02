@@ -43,6 +43,8 @@
   .cover-page .cover-art{border-radius:16px;overflow:hidden;line-height:0}
   /* 표지는 세로 그림이라 글자가 잘리지 않게 전체를 보여 준다 */
   .cover-page .cover-art img{width:min(520px,100%);height:auto;display:block;margin:0 auto}
+  /* 표지 그림 안에 시리즈명과 제목과 원작자가 이미 있어, 위쪽 제목 묶음은 화면낭독용으로만 둔다 */
+  .cover-page.cover-image-title{position:relative;padding-top:20px}
   .page-text{
     font-size:1.45rem;line-height:1.72;font-weight:bold;
     margin:20px 2px 0;text-align:justify;word-break:keep-all;overflow-wrap:break-word;
@@ -101,7 +103,7 @@
   }
 </style></head><body><main class="wrap"><section class="reader" aria-label="동화 읽기">
 <div class="reader-top"><a class="back-btn" href="../">◀ 동화 목록</a><span class="reader-title">천천히 읽는 동화 · <strong>브레멘 음악대</strong></span></div>
-<div class="cover-page" id="coverCard" title="그림을 누르면 다음 쪽으로 넘어가요"><p class="series">천천히 읽는 동화 · 다섯 번째 동화</p><h2>브레멘 음악대</h2><p class="credits">글 그림 형제 · 다시쓰기 강성구</p><div class="cover-art"><img id="coverImg" src="../cover-bremen-musicians.webp" alt="위쪽 크림색 바탕에 &#x27;천천히 읽는 동화&#x27;, 큰 글씨로 &#x27;브레멘 음악대&#x27;, 그 아래 &#x27;그림 형제&#x27;라고 적혀 있습니다. 아래 그림 가운데에서는 회색 당나귀 위에 갈색 개, 주황 고양이, 흰 수탉이 차례로 올라타 입을 벌려 노래하고, 주변에 음표가 떠 있습니다. 오른쪽에는 불 켜진 작은 집, 왼쪽에는 꽃과 언덕 마을이 있으며 오른쪽 아래 둥근 칸에 작은 크림색 캐릭터가 있습니다."></div></div>
+<div class="cover-page cover-image-title" id="coverCard" title="그림을 누르면 다음 쪽으로 넘어가요"><p class="series sr-only">천천히 읽는 동화 · 다섯 번째 동화</p><h2 class="sr-only">브레멘 음악대</h2><p class="credits sr-only">글 그림 형제 · 다시쓰기 강성구</p><div class="cover-art"><img id="coverImg" src="../cover-bremen-musicians.webp" alt="위쪽 크림색 바탕에 &#x27;천천히 읽는 동화&#x27;, 큰 글씨로 &#x27;브레멘 음악대&#x27;, 그 아래 &#x27;그림 형제&#x27;라고 적혀 있습니다. 아래 그림 가운데에서는 회색 당나귀 위에 갈색 개, 주황 고양이, 흰 수탉이 차례로 올라타 입을 벌려 노래하고, 주변에 음표가 떠 있습니다. 오른쪽에는 불 켜진 작은 집, 왼쪽에는 꽃과 언덕 마을이 있으며 오른쪽 아래 둥근 칸에 작은 크림색 캐릭터가 있습니다."></div></div>
 <div class="page-art" id="pageArt" title="그림을 누르면 다음 쪽으로 넘어가요" hidden><img id="img" alt="오른쪽에 붉은 기와지붕과 큰 물레방아가 있는 돌 방앗간이 있고, 물레방아 아래로 물이 시냇물에 떨어집니다. 가운데 회색 당나귀는 등에 커다란 베이지색 자루 두 개를 지고 체크 무늬 천을 두른 채 고개를 조금 숙이고 길을 걷습니다. 목에는 종이 달렸고, 왼쪽 꽃밭과 오른쪽 아래 흰 오리가 밝은 수채화 풍경을 이룹니다."></div>
 <div id="text" class="page-text" hidden></div>
 <p id="page" class="page-label"></p>
